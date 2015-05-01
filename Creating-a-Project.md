@@ -1,7 +1,9 @@
 
 _Please note: the [Panoptes Front End](https://github.com/zooniverse/Panoptes-Front-End) is a continuous state of development at the moment. These instructions may go out of date FAST. Please add a comment on [this]() issue if you notice anything - thanks!_
 
-##Project details
+##Project Information
+
+###Project details
 
 * **Project avatar** _not yet implemented_: the project's logo that will represent your project on the Panoptes site.
  * _Specifications?_
@@ -22,19 +24,19 @@ _Please note: the [Panoptes Front End](https://github.com/zooniverse/Panoptes-Fr
 
 When you have finished, click on the green "Save" button to save your changes.
 
-##Science case
+###Science case
 There's only one field to complete here - the science case. Here you can present Zooniverse volunteers with the scientific motivation for why they should spend their time classifying your project's subjects. Markdown is supported, so you can include images, links to relevant papers or explainers, YouTube videos - anything you can thing of that will help to explain the science that underpins your project.
 
-##Results
+###Results
 This field (which supports Markdown) is to keep volunteers updated with any results from your project. It is only displayed in the project's navigation bar (along the top) when you add content.
 
-##FAQ
+###FAQ
 Here you can list and answer any Frequently Asked Questions (FAQs) for your project. Is is only displayed in the project's navigation bar (along the top) when you add content.
 
-##Education
+###Education
 For "Educational content".
 
-##Collaborators
+###Collaborators
 Here you can add other users to your project. There are various roles that a given user can be assigned:
 * **Collaborator**:
 * **Expert**: someone who knows _slightly_ more than you about the subject in question;
@@ -42,3 +44,7 @@ Here you can add other users to your project. There are various roles that a giv
 * **Moderator**:
 * **Tester**:
 * **Translator**:
+
+##Creating a workflow
+
+##Adding a subject set
