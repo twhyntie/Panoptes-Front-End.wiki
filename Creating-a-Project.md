@@ -30,3 +30,15 @@ This field (which supports Markdown) is to keep volunteers updated with any resu
 
 ##FAQ
 Here you can list and answer any Frequently Asked Questions (FAQs) for your project. Is is only displayed in the project's navigation bar (along the top) when you add content.
+
+##Education
+For "Educational content".
+
+##Collaborators
+Here you can add other users to your project. There are various roles that a given user can be assigned:
+* **Collaborator**:
+* **Expert**: someone who knows _slightly_ more than you about the subject in question;
+* **Scientist**:
+* **Moderator**:
+* **Tester**:
+* **Translator**:
