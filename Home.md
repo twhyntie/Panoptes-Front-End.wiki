@@ -1,4 +1,4 @@
-Welcome to the **Panoptes-Front-End** wiki!
+* [[Creating a Project]]
 
 ##Useful links
 
