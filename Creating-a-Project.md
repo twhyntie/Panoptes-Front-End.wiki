@@ -24,3 +24,11 @@ When you have finished, click on the green "Save" button to save your changes.
 
 ##Science case
 There's only one field to complete here - the science case. Here you can present Zooniverse volunteers with the scientific motivation for why they should spend their time classifying your project's subjects. Markdown is supported, so you can include images, links to relevant papers or explainers, YouTube videos - anything you can thing of that will help to explain the science that underpins your project.
+
+##Results
+* _What is this field actually for?_
+* _Where is it displayed?_
+
+##FAQ
+Here you can list and answer any Frequently Asked Questions (FAQs) for your project.
+* _Where is this displayed?_
