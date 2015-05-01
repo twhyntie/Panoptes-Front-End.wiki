@@ -8,8 +8,6 @@ _Please note: the [Panoptes Front End](https://github.com/zooniverse/Panoptes-Fr
  * _Where else does it appear?_
 * **Background image** _not yet implemented_: The image that will be displayed in the background of the project.
  * _Specifications?_
-* Volunteers can choose which workflow they work on
-* Private project
 * **Name**: The name of the project.
  * _Length restrictions/suggestions?_
  * _How is it used in the URL?_
@@ -18,3 +16,6 @@ _Please note: the [Panoptes Front End](https://github.com/zooniverse/Panoptes-Fr
  * _Length restrictions/suggestions?_
  * _Where else does it appear?_
 * **Introduction**: a longer description of the project. This appears on the front page of the project in  single column of text. [Markdown](http://daringfireball.net/projects/markdown/syntax) can be used to implement fancy formatting should you so desire. Volunteers will see this on the project's landing page just below the "Get Started!" (or workflow choice) button. Your **introduction** should convince them to click it.
+* **Tick boxes**:
+ * `Volunteers can choose which workflow they work on`:
+ * `Private project`:
